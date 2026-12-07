@@ -1,7 +1,0 @@
-torch
-torchvision
-timm
-gradio
-python-telegram-bot
-nest-asyncio
-Pillow
